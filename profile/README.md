@@ -1,14 +1,17 @@
 # MaximaLabs
 
-**Lab bukti keputusan otonom** — hasil bersih terukur, termasuk kegagalan.
+[MaximaLabs](https://maximalabs.tech) adalah lab di Indonesia. Kami menilai keputusan agen dari hasil kerjanya, termasuk tugas yang gagal.
 
-[MaximaLabs](https://maximalabs.tech) · Indonesia
+## [Armada](https://github.com/MaximaLabs/armada)
 
-## Proyek open source
+Pantau kondisi beberapa server dan kirim tugas dari satu tempat. Tiap server menentukan tugas mana yang boleh dijalankan.
 
-| Proyek | Kegunaan | Verifikasi |
-| --- | --- | --- |
-| [Armada](https://github.com/MaximaLabs/armada) | Mengatur pekerjaan agen di beberapa server dengan kebijakan eksekusi per host. | [CI](https://github.com/MaximaLabs/armada/actions/workflows/ci.yml) · [MIT](https://github.com/MaximaLabs/armada/blob/main/LICENSE) |
-| [Dev MCP Suite](https://github.com/MaximaLabs/dev-mcp-suite) | Menyimpan memori proyek, melanjutkan sesi, dan membuat checkpoint lokal untuk agen pemrograman. | [CI](https://github.com/MaximaLabs/dev-mcp-suite/actions/workflows/ci.yml) · [MIT](https://github.com/MaximaLabs/dev-mcp-suite/blob/master/LICENSE) |
+[CI Armada](https://github.com/MaximaLabs/armada/actions/workflows/ci.yml) · [Lisensi MIT Armada](https://github.com/MaximaLabs/armada/blob/main/LICENSE)
 
-Untuk riwayat proyek dan rujukan pengganti, lihat [panduan repositori publik](https://github.com/MaximaLabs/.github/blob/main/docs/repo-standard.md).
+## [Dev MCP Suite](https://github.com/MaximaLabs/dev-mcp-suite)
+
+Catat keputusan proyek dan simpan checkpoint lokal sebelum mengubah kode. Saat sesi berganti, agen bisa melanjutkan pekerjaan dari catatan terakhir.
+
+[CI Dev MCP Suite](https://github.com/MaximaLabs/dev-mcp-suite/actions/workflows/ci.yml) · [Lisensi MIT Dev MCP Suite](https://github.com/MaximaLabs/dev-mcp-suite/blob/master/LICENSE)
+
+Lihat [status proyek dan arsip](https://github.com/MaximaLabs/.github/blob/main/docs/repo-standard.md) untuk menemukan repo yang masih dikelola.
