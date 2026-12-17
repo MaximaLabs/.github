@@ -2,15 +2,13 @@
 
 **Lab bukti keputusan otonom** — hasil bersih terukur, termasuk kegagalan.
 
-🌐 https://maximalabs.tech · Indonesia
+[MaximaLabs](https://maximalabs.tech) · Indonesia
 
-| Proyek | Fungsi | Status |
-|---|---|---|
-| [Olympus](https://github.com/MaximaLabs/olympus-rust) | Workspace Cloud Operation & L1 shifting | Aktif (privat) |
-| [Pythia](https://github.com/MaximaLabs/pythia-rust) | Mesin keputusan ekonomi, paper/live gate | Aktif (privat) |
-| [Agora](https://github.com/MaximaLabs/agora-rust) | Keuangan & operasi multi-perusahaan | Aktif (privat) |
-| [Centurion](https://github.com/MaximaLabs/centurion-rust) | Armada node/agen | Aktif (privat) |
-| [dev-mcp-suite](https://github.com/MaximaLabs/dev-mcp-suite) | Memori & handoff persisten untuk coding agent | Open source |
-| [armada](https://github.com/MaximaLabs/armada) | Agent fabric antar-server | Open source |
+## Proyek open source
 
-Repo bertanda legacy/arsip pada deskripsinya bukan sumber kebenaran; ikuti penunjuk `CANONICAL.md` di repo tersebut.
+| Proyek | Kegunaan | Verifikasi |
+| --- | --- | --- |
+| [Armada](https://github.com/MaximaLabs/armada) | Mengatur pekerjaan agen di beberapa server dengan kebijakan eksekusi per host. | [CI](https://github.com/MaximaLabs/armada/actions/workflows/ci.yml) · [MIT](https://github.com/MaximaLabs/armada/blob/main/LICENSE) |
+| [Dev MCP Suite](https://github.com/MaximaLabs/dev-mcp-suite) | Menyimpan memori proyek, melanjutkan sesi, dan membuat checkpoint lokal untuk agen pemrograman. | [CI](https://github.com/MaximaLabs/dev-mcp-suite/actions/workflows/ci.yml) · [MIT](https://github.com/MaximaLabs/dev-mcp-suite/blob/master/LICENSE) |
+
+Untuk riwayat proyek dan rujukan pengganti, lihat [panduan repositori publik](https://github.com/MaximaLabs/.github/blob/main/docs/repo-standard.md).
