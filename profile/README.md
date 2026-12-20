@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero.svg" alt="MaximaLabs — lab bukti keputusan otonom di Indonesia. Hasil bersih terukur, termasuk kegagalan. Satu metode menghubungkan proyek Agora, Olympus, Centurion, Prometheus, Pythia, dan Athena." width="100%">
+  <img src="assets/brand/browser-download-20261220T124850.238256102Z-3-Gemini_Generated_Image_cfb0f8981b652558.jpeg" alt="MaximaLabs — lab bukti keputusan otonom di Indonesia. Hasil bersih terukur, termasuk kegagalan. Satu metode menghubungkan proyek Agora, Olympus, Centurion, Prometheus, Pythia, dan Athena." width="100%">
 </div>
 
 <p align="center">
