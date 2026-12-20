@@ -9,16 +9,17 @@
   "sources": [
     "api.github.com orgs/MaximaLabs/repos",
     "api.github.com orgs/MaximaLabs/members",
-    "api.github.com repos/MaximaLabs/dev-mcp-suite",
+    "api.github.com repos/verrysimatupang99/dev-mcp-suite",
     "registry.npmjs.org/@maximalabs/dev-mcp-suite",
-    "maximalabs.tech/research"
+    "maximalabs.tech/research",
+    "api.npmjs.org downloads @maximalabs/dev-mcp-suite"
   ],
   "snap_label": "potret 20 Des 2026 · sumber: api.github.com",
   "stats": [
     {
-      "big": "32",
+      "big": "19",
       "l1": "repositori",
-      "l2": "4 publik · 28 privat"
+      "l2": "2 publik · 17 privat"
     },
     {
       "big": "2",
@@ -26,20 +27,20 @@
       "l2": "satu metode"
     },
     {
-      "big": "96",
-      "l1": "stars",
-      "l2": "dev-mcp-suite",
-      "amber": true
-    },
-    {
       "big": "3.6.2",
       "l1": "versi npm",
       "l2": "@maximalabs"
     },
     {
-      "big": "4",
+      "big": "2",
       "l1": "repo open source",
-      "l2": "bisa diaudit publik"
+      "l2": "bisa diaudit"
+    },
+    {
+      "big": "845",
+      "l1": "unduhan npm",
+      "l2": "per 30 hari",
+      "amber": true
     }
   ],
   "titles": {
@@ -56,7 +57,7 @@
     "connect": "laporan masalah · pertanyaan teknis · kerja sama"
   },
   "labels": {
-    "stats": "Statistik org diperiksa 20 Desember 2026: 32 repositori total (4 publik, 28 privat), 2 orang, 96 stars pada dev-mcp-suite, npm versi 3.6.2, 4 repo open source. Sumber: api.github.com.",
+    "stats": "Statistik org diperiksa 20 Desember 2026: 19 repositori total (2 publik, 17 privat), 2 orang, npm @maximalabs versi 3.6.2 dengan 845 unduhan dalam 30 hari terakhir, 2 repo open source. Sumber: api.github.com dan api.npmjs.org.",
     "now": "Sedang berjalan: perkakas MCP Centurion dirilis 18 sampai 20 Desember, dev-mcp-suite aktif dirawat, gerbang bukti Pythia paper-first, Olympus lockdown.",
     "stack": "Perangkat: Rust, Python, TypeScript, Go, SQL, Linux, Docker, Kubernetes, PostgreSQL, MCP, npm, nginx",
     "ekosistem": "Ekosistem lab: satu metode menghubungkan riset ekonomi (Pythia, Prometheus, Athena), operasional (Olympus, Agora, Centurion), dan perkakas agen (dev-mcp-suite, armada, Pantheon)",
