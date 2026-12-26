@@ -1,76 +1,118 @@
 {
   "brand": "org",
-  "ink": "#0A0A0B",
-  "cream": "#EAEAE6",
-  "amber": "#e8a33d",
-  "quarter": true,
-  "ecosystem": true,
-  "snapshot_date": "2026-12-20",
+  "snapshot_date": "2026-12-26",
   "sources": [
     "api.github.com orgs/MaximaLabs/repos",
     "api.github.com orgs/MaximaLabs/members",
     "api.github.com repos/verrysimatupang99/dev-mcp-suite",
     "registry.npmjs.org/@maximalabs/dev-mcp-suite",
-    "maximalabs.tech/research",
-    "api.npmjs.org downloads @maximalabs/dev-mcp-suite"
+    "api.npmjs.org downloads @maximalabs/dev-mcp-suite",
+    "maximalabs.tech (proyek, riset, metodologi)"
   ],
-  "snap_label": "potret 20 Des 2026 · sumber: api.github.com",
+  "snap_label": "potret 26 Des 2026 · sumber: api.github.com",
+  "kicker": "Independent AI-Driven Research Lab",
+  "hero_lines": [
+    [
+      "MENGUJI",
+      "text"
+    ],
+    [
+      "KEPUTUSAN",
+      "text"
+    ],
+    [
+      "OTONOM.",
+      "amber"
+    ]
+  ],
+  "lede": "Kami meneliti biaya keputusan otomatis, dari catatan lapangan hingga simulasi pasar.",
+  "meta_row": [
+    {
+      "text": "Indonesia",
+      "amber": true
+    },
+    {
+      "text": "github.com/MaximaLabs"
+    },
+    {
+      "text": "npm @maximalabs"
+    },
+    {
+      "text": "terbuka untuk usulan kerja sama",
+      "amber": true
+    }
+  ],
+  "labels": {
+    "hero": "MaximaLabs — Independent AI-Driven Research Lab. Menguji keputusan otonom: kami meneliti biaya keputusan otomatis, dari catatan lapangan hingga simulasi pasar.",
+    "stats": "Statistik org diperiksa 26 Desember 2026: 13 repositori (3 publik, 10 privat), 1 anggota, npm @maximalabs/dev-mcp-suite versi 4.0.1, 97 bintang, 1205 unduhan dalam 30 hari terakhir. Sumber: api.github.com dan api.npmjs.org.",
+    "now": "Sedang berjalan: permukaan MCP Centurion dirilis 18 sampai 20 Desember, dev-mcp-suite v4.0.1 aktif dirawat, gerbang bukti Pythia paper-first, Olympus dalam lockdown.",
+    "featured": "Proyek lab per 20 Desember 2026: lima proyek AI-Driven — Dev MCP Suite, Centurion, IDX Oracle, Agora, Pythia.",
+    "method": "Satu metode: riset ekonomi, operasional lapangan, dan perkakas agen diuji dengan gerbang bukti yang sama.",
+    "metode": "Satu metode menghubungkan lima proyek AI-Driven MaximaLabs: Dev MCP Suite, Centurion, IDX Oracle, Agora, dan Pythia.",
+    "shipped": "Enam pull request digabung di repo publik 17 sampai 20 Desember 2026.",
+    "research": "Tiga catatan riset terbaru di maximalabs.tech/research.",
+    "stack": "Perangkat: Rust, Python, TypeScript, Go, SQL, Linux, Docker, Kubernetes, PostgreSQL, MCP, npm, nginx",
+    "connect": "Laporan masalah, pertanyaan teknis, atau usulan kerja sama.",
+    "cta": "Bukti dulu, klaim kemudian — hasil negatif juga diterbitkan; hubungi hello@maximalabs.tech"
+  },
+  "titles": {
+    "now": "SEDANG BERJALAN",
+    "featured": "Lima proyek AI-Driven",
+    "featured_sub": "Daftar proyek per 20 Desember 2026. Status teknis mengikuti waktu pengukuran Agora, Pythia, dan Centurion.",
+    "method": "Satu metode",
+    "method_sub": "Riset ekonomi, operasional lapangan, dan perkakas agen diuji dengan gerbang bukti yang sama.",
+    "shipped": "Baru digabung",
+    "shipped_sub": "Pull request di repo publik, 17–20 Desember 2026.",
+    "research": "Jurnal riset",
+    "research_sub": "Catatan pengujian, termasuk hasil negatif.",
+    "connect": "Kontak",
+    "connect_sub": "Laporan masalah lewat GitHub; pertanyaan teknis dan kerja sama lewat email."
+  },
+  "micro": {
+    "now": "// sedang berjalan · 26 Des 2026",
+    "featured": "// proyek",
+    "method": "// metodologi",
+    "shipped": "// baru digabung",
+    "research": "// riset",
+    "connect": "// kontak"
+  },
   "stats": [
     {
-      "big": "19",
+      "big": "13",
       "l1": "repositori",
-      "l2": "2 publik · 17 privat"
+      "l2": "3 publik · 10 privat"
     },
     {
-      "big": "2",
-      "l1": "orang",
-      "l2": "satu metode"
+      "big": "1",
+      "l1": "anggota",
+      "l2": "org publik"
     },
     {
-      "big": "3.6.2",
+      "big": "4.0.1",
       "l1": "versi npm",
       "l2": "@maximalabs"
     },
     {
-      "big": "2",
-      "l1": "repo open source",
-      "l2": "bisa diaudit"
+      "big": "97",
+      "l1": "bintang",
+      "l2": "dev-mcp-suite",
+      "amber": true
     },
     {
-      "big": "845",
+      "big": "1205",
       "l1": "unduhan npm",
-      "l2": "per 30 hari",
+      "l2": "30 hari terakhir",
       "amber": true
     }
   ],
-  "titles": {
-    "now": "SEDANG BERJALAN",
-    "featured": "PROYEK LAB",
-    "shipped": "BARU DIGABUNG",
-    "research": "JURNAL RISET",
-    "connect": "KONTAK"
-  },
-  "micro": {
-    "featured": "sistem privat tidak ditautkan — 404 bagi publik",
-    "shipped": "PR merged di repo publik — tiap kartu menautkan PR-nya",
-    "research": "catatan pengujian — maximalabs.tech/research",
-    "connect": "laporan masalah · pertanyaan teknis · kerja sama"
-  },
-  "labels": {
-    "stats": "Statistik org diperiksa 20 Desember 2026: 19 repositori total (2 publik, 17 privat), 2 orang, npm @maximalabs versi 3.6.2 dengan 845 unduhan dalam 30 hari terakhir, 2 repo open source. Sumber: api.github.com dan api.npmjs.org.",
-    "now": "Sedang berjalan: perkakas MCP Centurion dirilis 18 sampai 20 Desember, dev-mcp-suite aktif dirawat, gerbang bukti Pythia paper-first, Olympus lockdown.",
-    "stack": "Perangkat: Rust, Python, TypeScript, Go, SQL, Linux, Docker, Kubernetes, PostgreSQL, MCP, npm, nginx",
-    "ekosistem": "Ekosistem lab: satu metode menghubungkan riset ekonomi (Pythia, Prometheus, Athena), operasional (Olympus, Agora, Centurion), dan perkakas agen (dev-mcp-suite, armada, Pantheon)",
-    "cta": "Bukti dulu, klaim kemudian — hasil negatif juga diterbitkan; hubungi hello@maximalabs.tech"
-  },
   "now": [
     {
-      "text": "Permukaan MCP pertama Centurion — pembungkus centurion-cli dan inventaris workspace",
+      "text": "Permukaan MCP Centurion — pembungkus centurion-cli dan inventaris workspace",
       "status": "DIRILIS 18–20 DES",
       "col": "green"
     },
     {
-      "text": "Perawatan dev-mcp-suite — hardening keamanan checkpoint, init, UI, update-check",
+      "text": "Perawatan dev-mcp-suite — v4.0.1 memperbaiki instalasi Hermes tanpa menimpa konfigurasi yang ada",
       "status": "AKTIF DIRAWAT",
       "col": "green"
     },
@@ -85,80 +127,83 @@
       "col": "amber"
     }
   ],
-  "featured": [
+  "projects": [
     {
-      "slug": "olympus",
-      "num": "01",
-      "name": "Olympus",
-      "desc": "Workspace cloud operation & shifting L1 — shift desk produksi",
-      "status": "privat · lockdown",
-      "col": "amber",
-      "alt": "Olympus: workspace cloud operation, privat, lockdown"
-    },
-    {
-      "slug": "pythia",
-      "num": "02",
-      "name": "Pythia",
-      "desc": "Mesin keputusan ekonomi dengan gerbang paper/live",
-      "status": "privat · laba belum terbukti",
-      "col": "amber",
-      "alt": "Pythia: mesin keputusan ekonomi, privat, laba belum terbukti"
-    },
-    {
-      "slug": "agora",
-      "num": "03",
-      "name": "Agora",
-      "desc": "Keuangan & operasi multi-perusahaan",
-      "status": "privat",
-      "col": "amber",
-      "alt": "Agora: keuangan multi-perusahaan, privat"
+      "slug": "dev-mcp-suite",
+      "name": "Dev MCP Suite",
+      "kicker": "Memori agen",
+      "desc": "Menyimpan keputusan, berkas terdampak, dan pengujian berikutnya di checkpoint lokal.",
+      "status": "Terbuka",
+      "status_col": "green",
+      "tags": [
+        "TypeScript",
+        "MCP",
+        "MIT"
+      ],
+      "link": "Lihat perkakas",
+      "oss": true,
+      "amber": true,
+      "alt": "Dev MCP Suite — memori agen, open source MIT, 97 bintang, v4.0.1 di npm"
     },
     {
       "slug": "centurion",
-      "num": "04",
       "name": "Centurion",
-      "desc": "Armada node/agen lewat hub HTTPS tanpa SSH inbound",
-      "status": "privat",
-      "col": "amber",
-      "alt": "Centurion: armada node dan agen, privat"
+      "kicker": "Infrastruktur armada",
+      "desc": "Control plane armada node lewat HTTPS :443 dengan certificate pinning, menggantikan bus Armada.",
+      "status": "Privat",
+      "status_col": "muted",
+      "tags": [
+        "Rust",
+        "HTTPS :443"
+      ],
+      "link": "Lihat catatan",
+      "alt": "Centurion — control plane armada node lewat HTTPS :443 dengan certificate pinning"
     },
     {
-      "slug": "pantheon",
-      "num": "05",
-      "name": "Pantheon",
-      "desc": "Hub tipis penghubung sesi agen existing",
-      "status": "privat",
-      "col": "amber",
-      "alt": "Pantheon: hub sesi agen, privat"
+      "slug": "idx-oracle",
+      "name": "IDX Oracle",
+      "kicker": "Riset pasar",
+      "desc": "Menilai periode yang belum terlihat setelah melatih model pada pengamatan sebelumnya. Skor historis bukan jaminan imbal hasil.",
+      "status": "Riset",
+      "status_col": "muted",
+      "tags": [
+        "Evaluasi historis"
+      ],
+      "link": "Catatan IDX Oracle",
+      "alt": "IDX Oracle — riset pasar, skor historis bukan jaminan imbal hasil"
     },
     {
-      "slug": "dev-mcp-suite",
-      "num": "06",
-      "name": "Dev MCP Suite",
-      "desc": "Memori & handoff persisten untuk coding agent",
-      "status": "open source · 96★",
-      "col": "green",
-      "alt": "Dev MCP Suite: open source, 96 stars, v3.6.2 di npm"
+      "slug": "agora",
+      "name": "Agora",
+      "kicker": "Operasi lapangan",
+      "desc": "Contoh prototipe menghubungkan catatan kas, laporan lapangan, dan jam alat. Penggunaan lapangan belum terukur.",
+      "status": "Prototipe",
+      "status_col": "muted",
+      "tags": [
+        "Arsip",
+        "Daring",
+        "20 ms"
+      ],
+      "link": "Lihat contoh Agora",
+      "alt": "Agora — prototipe operasi lapangan, penggunaan lapangan belum terukur"
     },
     {
-      "slug": "armada",
-      "num": "07",
-      "name": "Armada",
-      "desc": "Agent fabric antar-server, zero-dependency",
-      "status": "open source",
-      "col": "green",
-      "alt": "Armada: open source, zero-dependency"
-    },
-    {
-      "slug": "proof-kv",
-      "num": "08",
-      "name": "Proof-KV",
-      "desc": "Audit log hash-chain — eksperimen Rattle",
-      "status": "rencana",
-      "col": "cream",
-      "alt": "Proof-KV: audit log hash-chain, rencana"
+      "slug": "pythia",
+      "name": "Pythia",
+      "kicker": "Keputusan ekonomi",
+      "desc": "Membandingkan hasil simulasi dengan biaya transaksi dan jumlah sampel. Laba bersih belum terbukti.",
+      "status": "Simulasi",
+      "status_col": "muted",
+      "tags": [
+        "Arsip",
+        "Daring",
+        "1108 ms"
+      ],
+      "link": "Lihat metode Pythia",
+      "alt": "Pythia — keputusan ekonomi, simulasi, laba bersih belum terbukti"
     }
   ],
+  "method_note": "sistem privat tetap privat — yang terbuka bisa dibaca, diaudit, dan dijalankan siapa pun",
   "shipped": [
     {
       "repo": "dev-mcp-suite",
@@ -205,25 +250,25 @@
   ],
   "posts": [
     {
-      "tag": "CATATAN · RISET",
+      "tag": "Catatan · Riset",
       "title": "Solo ERP, enam bulan iterasi — custom di alur yang spesifik",
       "date": "14 Des 2026",
       "source": "maximalabs.tech",
       "alt": "Catatan riset: Solo ERP, enam bulan iterasi, 14 Desember 2026"
     },
     {
-      "tag": "CATATAN · RISET",
+      "tag": "Catatan · Riset",
       "title": "Pohon SaaS vs charter — cabang diparkir sengaja",
       "date": "14 Des 2026",
       "source": "maximalabs.tech",
-      "alt": "Catatan riset: Pohon SaaS vs charter, 14 Desember 2026"
+      "alt": "Catatan riset: Pohon SaaS vs charter, cabang diparkir sengaja, 14 Desember 2026"
     },
     {
-      "tag": "CATATAN · RISET",
+      "tag": "Catatan · Riset",
       "title": "WEF Future of Jobs 2027 — caveat dulu",
       "date": "13 Des 2026",
       "source": "maximalabs.tech",
-      "alt": "Catatan riset: WEF Future of Jobs 2027, 13 Desember 2026"
+      "alt": "Catatan riset: WEF Future of Jobs 2027, caveat dulu, 13 Desember 2026"
     }
   ],
   "stack": [
@@ -279,29 +324,30 @@
   "stack_cols": 6,
   "socials": [
     {
-      "name": "WEBSITE",
+      "name": "Website",
       "sub": "maximalabs.tech",
       "alt": "Website maximalabs.tech"
     },
     {
-      "name": "GITHUB",
+      "name": "GitHub",
       "sub": "github.com/MaximaLabs",
       "alt": "GitHub MaximaLabs"
     },
     {
-      "name": "NPM",
+      "name": "npm",
       "sub": "@maximalabs/dev-mcp-suite",
-      "alt": "npm maximalabs"
+      "alt": "npm @maximalabs/dev-mcp-suite"
     },
     {
-      "name": "EMAIL",
+      "name": "Email",
       "sub": "hello@maximalabs.tech",
       "alt": "Email hello@maximalabs.tech"
     }
   ],
   "cta": {
-    "big": "BUKTI DULU, KLAIM KEMUDIAN",
-    "sub": "hasil negatif juga diterbitkan; profit tidak diklaim sebelum gerbang buktinya lolos — hello@maximalabs.tech"
+    "big": "Bukti dulu, klaim kemudian",
+    "sub": "Hasil negatif juga diterbitkan; profit tidak diklaim sebelum gerbang buktinya lolos.",
+    "link": "hello@maximalabs.tech"
   },
   "outdir": "../../profile/assets/cards"
 }
