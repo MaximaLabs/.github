@@ -150,8 +150,8 @@
       "name": "Centurion",
       "kicker": "Infrastruktur armada",
       "desc": "Control plane armada node lewat HTTPS :443 dengan certificate pinning, menggantikan bus Armada.",
-      "status": "Terbuka",
-      "status_col": "green",
+      "status": "Privat",
+      "status_col": "muted",
       "tags": [
         "Rust",
         "HTTPS :443"
